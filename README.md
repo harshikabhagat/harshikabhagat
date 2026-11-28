@@ -25,5 +25,5 @@ Git workflows, API interaction, and Markdown documentation.
 - Exploring cybersecurity and AI/ML.
 
 ## Connect With Me
-- LinkedIn: [Your LinkedIn Profile URL]
-- Email: [Your College Email Address]
+- LinkedIn: www.linkedin.com/in/harshika-bhagat-717916430
+- Email: harshika2105@gmail.com
